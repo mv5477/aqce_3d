@@ -1,0 +1,8 @@
+numpy
+pandas
+Pillow
+qiskit
+qulacs
+qiskit-qasm3-import
+medmnist
+matplotlib

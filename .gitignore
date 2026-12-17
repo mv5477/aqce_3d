@@ -1,0 +1,6 @@
+__pycache__/
+data/
+venv/
+*.ipynb
+qsvc*
+tomography.py
