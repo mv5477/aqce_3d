@@ -223,8 +223,8 @@ def parse_args():
     parser.add_argument('--partition', choices=('train', 'test', 'val'), default='train',
                         help='MedMNIST partition to encode (default: train)')
     parser.add_argument(
-        '--encoding', choices=('amplitude', 'frqi'), default='amplitude',
-        help='Image encoding family (default: amplitude)',
+        '--encoding', choices=('amplitude', 'frqi'), default='frqi',
+        help='Image encoding family (default: %(default)s)',
     )
     parser.add_argument(
         '--reordering', choices=('hierarchical', 'linear'), default='hierarchical',
